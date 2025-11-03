@@ -1,0 +1,13 @@
+# Geral
+.DS_Store
+*.log
+*.tmp
+
+
+# Ambiente
+.env
+.env.*
+
+
+# Node
+node_modules/
